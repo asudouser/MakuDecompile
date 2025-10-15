@@ -1,0 +1,110 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>MakuTweaker</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>True</UseWPF>
+    <TargetFramework>netcoreapp8.0</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="makutweaker-20new.png" />
+    <None Remove="hidepart.baml" />
+    <None Remove="sysandrec.baml" />
+    <None Remove="telemetry.baml" />
+    <None Remove="makut.png" />
+    <None Remove="hand_heart_donate_icon.png" />
+    <None Remove="uwp.baml" />
+    <None Remove="makutweakernewnoround.png" />
+    <None Remove="you-tube-16.png" />
+    <None Remove="personalization.baml" />
+    <None Remove="explorer.baml" />
+    <None Remove="pci.baml" />
+    <None Remove="windowsupdate.baml" />
+    <None Remove="windowscomponents.baml" />
+    <None Remove="contextmenu.baml" />
+    <None Remove="mainwindow.baml" />
+    <None Remove="quickset.baml" />
+    <None Remove="settingsabout.baml" />
+    <None Remove="telegram_2019_logo.svg.png" />
+    <None Remove="appinstall.baml" />
+    <None Remove="act.baml" />
+    <None Remove="makutweakerabout.png" />
+    <None Remove="sat.baml" />
+    <None Remove="app.baml" />
+    <None Remove="ilovemakutweakerdialog.baml" />
+    <None Remove="MakuTweakerNew.MakuT.ico" />
+    <None Remove="MakuTweakerNew.BuildLab.txt" />
+    <None Remove="MakuTweakerNew.BuildNumber.txt" />
+    <None Remove="MakuTweakerNew.HWID.cmd" />
+    <None Remove="MakuTweakerNew.Office.cmd" />
+    <EmbeddedResource Include="makutweaker-20new.png" LogicalName="makutweaker%20new.png" />
+    <EmbeddedResource Include="hidepart.baml" LogicalName="hidepart.baml" />
+    <EmbeddedResource Include="sysandrec.baml" LogicalName="sysandrec.baml" />
+    <EmbeddedResource Include="telemetry.baml" LogicalName="telemetry.baml" />
+    <EmbeddedResource Include="makut.png" LogicalName="makut.png" />
+    <EmbeddedResource Include="hand_heart_donate_icon.png" LogicalName="hand_heart_donate_icon.png" />
+    <EmbeddedResource Include="uwp.baml" LogicalName="uwp.baml" />
+    <EmbeddedResource Include="makutweakernewnoround.png" LogicalName="makutweakernewnoround.png" />
+    <EmbeddedResource Include="you-tube-16.png" LogicalName="you-tube-16.png" />
+    <EmbeddedResource Include="personalization.baml" LogicalName="personalization.baml" />
+    <EmbeddedResource Include="explorer.baml" LogicalName="explorer.baml" />
+    <EmbeddedResource Include="pci.baml" LogicalName="pci.baml" />
+    <EmbeddedResource Include="windowsupdate.baml" LogicalName="windowsupdate.baml" />
+    <EmbeddedResource Include="windowscomponents.baml" LogicalName="windowscomponents.baml" />
+    <EmbeddedResource Include="contextmenu.baml" LogicalName="contextmenu.baml" />
+    <EmbeddedResource Include="mainwindow.baml" LogicalName="mainwindow.baml" />
+    <EmbeddedResource Include="quickset.baml" LogicalName="quickset.baml" />
+    <EmbeddedResource Include="settingsabout.baml" LogicalName="settingsabout.baml" />
+    <EmbeddedResource Include="telegram_2019_logo.svg.png" LogicalName="telegram_2019_logo.svg.png" />
+    <EmbeddedResource Include="appinstall.baml" LogicalName="appinstall.baml" />
+    <EmbeddedResource Include="act.baml" LogicalName="act.baml" />
+    <EmbeddedResource Include="makutweakerabout.png" LogicalName="makutweakerabout.png" />
+    <EmbeddedResource Include="sat.baml" LogicalName="sat.baml" />
+    <EmbeddedResource Include="app.baml" LogicalName="app.baml" />
+    <EmbeddedResource Include="ilovemakutweakerdialog.baml" LogicalName="ilovemakutweakerdialog.baml" />
+    <EmbeddedResource Include="MakuTweakerNew.MakuT.ico" LogicalName="MakuTweakerNew.MakuT.ico" />
+    <EmbeddedResource Include="MakuTweakerNew.BuildLab.txt" LogicalName="MakuTweakerNew.BuildLab.txt" />
+    <EmbeddedResource Include="MakuTweakerNew.BuildNumber.txt" LogicalName="MakuTweakerNew.BuildNumber.txt" />
+    <EmbeddedResource Include="MakuTweakerNew.HWID.cmd" LogicalName="MakuTweakerNew.HWID.cmd" />
+    <EmbeddedResource Include="MakuTweakerNew.Office.cmd" LogicalName="MakuTweakerNew.Office.cmd" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="MicaWPF">
+      <HintPath>MicaWPF.dll</HintPath>
+    </Reference>
+    <Reference Include="ModernWpf">
+      <HintPath>ModernWpf.dll</HintPath>
+    </Reference>
+    <Reference Include="ModernWpf.Controls">
+      <HintPath>ModernWpf.Controls.dll</HintPath>
+    </Reference>
+    <Reference Include="MicaWPF.Core">
+      <HintPath>MicaWPF.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Hardcodet.NotifyIcon.Wpf">
+      <HintPath>Hardcodet.NotifyIcon.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management">
+      <HintPath>System.Management.dll</HintPath>
+    </Reference>
+    <Reference Include="Vortice.DXGI">
+      <HintPath>Vortice.DXGI.dll</HintPath>
+    </Reference>
+    <Reference Include="SharpGen.Runtime">
+      <HintPath>SharpGen.Runtime.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
